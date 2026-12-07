@@ -2421,12 +2421,6 @@
         "price": 3.99,
         "regular_price": null
       },
-      "baseline_price": 3.99,
-      "baseline_confidence": {
-        "kind": "member",
-        "observations": 3,
-        "window_weeks": 8
-      },
       "valid_from": "2026-11-11",
       "valid_to": "2026-11-17",
       "deeplink": null,
@@ -3078,12 +3072,6 @@
         "type": "member_price",
         "price": 19.99,
         "regular_price": null
-      },
-      "baseline_price": 19.99,
-      "baseline_confidence": {
-        "kind": "member",
-        "observations": 3,
-        "window_weeks": 8
       },
       "valid_from": "2026-11-11",
       "valid_to": "2026-11-17",
